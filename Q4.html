@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeedBack Form</title>
+</head>
+<body>
+    <h2>Feedback Form</h2>
+
+<form>
+
+    Name:<br>
+    <input type="text" required><br><br>
+
+    Email:<br>
+    <input type="email" required><br><br>
+
+    Mobile:<br>
+    <input type="tel" pattern="[0-9]{10}" required><br><br>
+
+    Select Type:<br>
+    <select required>
+        <option value="">Select</option>
+        <option>General FeedBack</option>
+        <option>Complaint FeedBack</option>
+        <option>Suggestion FeedBack</option>
+    </select><br><br>
+
+    Message:<br>
+    <textarea rows="10" cols="50" required></textarea><br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+</body>
+</html>
+
+
